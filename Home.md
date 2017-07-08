@@ -1,7 +1,7 @@
-Welcome to the OLAP-12c wiki!
+Install OLAP example in 12c. 
 
 This page has got the Oracle schema which has been modified to suite the oracle 12C PDB DB creation. 
-With Oracle 12c , Oracle introduced the concept of Multi-tenant DB's . It introduced the concept of Container DB's and Pluggable DB's.
+With Oracle 12c, Oracle introduced the concept of Multi-tenant DB's . It introduced the concept of Container DB's and Pluggable DB's.
 Container DB is the parent DB as I would call it and to it the users add/pluggable DBs. 
 The pluggable DB's are low resource intensive DB's . 
 More about Pluggable DB's and their installation is in the below. 
