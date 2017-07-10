@@ -1,4 +1,4 @@
-Install OLAP example in 12c. 
+Install OLAP  11g schema example in 12c. 
 
 This page has got the Oracle schema which has been modified to suite the oracle 12C PDB DB creation. 
 With Oracle 12c, Oracle introduced the concept of Multi-tenant DB's . It introduced the concept of Container DB's and Pluggable DB's.
